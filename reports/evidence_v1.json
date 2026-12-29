@@ -1,0 +1,510 @@
+{
+ "version": "evidence_v1",
+ "note": "Hand-picked by reading the reviews, not by the tagger. scripts/aggregate.py checks every id and quote. Order is not a ranking.",
+ "cell_quotes": {
+  "group_type": {
+   "trip": [
+    {
+     "post_id": "playstore-3d5ac6d95e",
+     "text": "Excellent app when doing trips with group of friends"
+    },
+    {
+     "post_id": "playstore-0774f95429",
+     "text": "avoids the headaches of friends trying to sort out travel costs"
+    }
+   ],
+   "flatmates": [
+    {
+     "post_id": "playstore-901a59e815",
+     "text": "perfect for renters and roommates"
+    },
+    {
+     "post_id": "playstore-23922251e4",
+     "text": "splitting utilities with a housemate"
+    }
+   ],
+   "couple": [
+    {
+     "post_id": "playstore-25cdf1003d",
+     "text": "My wife and I used to use this app regularly"
+    }
+   ],
+   "family": [
+    {
+     "post_id": "playstore-88dce351cd",
+     "text": "Not user friendly for families that just want to track bills"
+    },
+    {
+     "post_id": "playstore-ae883aeef2",
+     "text": "split up expenses between family and friends"
+    }
+   ]
+  },
+  "stuck_stage": {
+   "adding": [
+    {
+     "post_id": "playstore-3b68ff8ca3",
+     "text": "can't even add expenses more than 4 entries in a day"
+    },
+    {
+     "post_id": "playstore-85a46aef41",
+     "text": "you cant add anyone new to the expense"
+    }
+   ],
+   "seeing_believing": [
+    {
+     "post_id": "playstore-cc8077f393",
+     "text": "most all calcs are wrong and people owing wrong people"
+    },
+    {
+     "post_id": "playstore-08efb66e14",
+     "text": "showing owe balance of only 1 member whereas we have 3 members"
+    }
+   ],
+   "paying": [
+    {
+     "post_id": "playstore-ad894ee8e7",
+     "text": "making payments is highly frustrating"
+    },
+    {
+     "post_id": "playstore-2d90774b2b",
+     "text": "no money would be sent and that the change was only to the balance recorded in the app"
+    }
+   ],
+   "marking_settled": [
+    {
+     "post_id": "playstore-fdb1c9b5db",
+     "text": "Record a payment is hard to find"
+    },
+    {
+     "post_id": "playstore-f5ea4c7f58",
+     "text": "had to settle a payment to add a another payment"
+    }
+   ],
+   "not_stuck": [
+    {
+     "post_id": "playstore-83ef1b620d",
+     "text": "easily settled up afterwards"
+    },
+    {
+     "post_id": "playstore-4cbe890d42",
+     "text": "all are dues were kept perfectly calculated and settled"
+    }
+   ]
+  },
+  "app_issue": {
+   "daily_limit": [
+    {
+     "post_id": "playstore-bb5f07d744",
+     "text": "You can't add more than 3 expenses per day"
+    },
+    {
+     "post_id": "playstore-456c3ca885",
+     "text": "limited the number of expenses you can add"
+    }
+   ],
+   "paywall_pro": [
+    {
+     "post_id": "playstore-243c25af37",
+     "text": "pushy about subscribing to the paid version"
+    },
+    {
+     "post_id": "playstore-90c506beb6",
+     "text": "basic functionality is now behind a paywall"
+    }
+   ],
+   "ads_wait_timer": [
+    {
+     "post_id": "playstore-0ed0501ee5",
+     "text": "showing an ad before you can enter a transaction"
+    },
+    {
+     "post_id": "playstore-f88b011504",
+     "text": "you need to wait 10 seconds after hitting add expense"
+    }
+   ],
+   "splitwise_pay": [
+    {
+     "post_id": "playstore-e1f77eff97",
+     "text": "It takes 5 days to get your money"
+    },
+    {
+     "post_id": "playstore-a1e14adceb",
+     "text": "Payments default to splitwise pay, which nobody prefers"
+    }
+   ],
+   "sync_bug": [
+    {
+     "post_id": "playstore-dd3e3af63d",
+     "text": "wrong calculations of split expenses"
+    },
+    {
+     "post_id": "playstore-0289984cd2",
+     "text": "total keep going to the wrong person"
+    }
+   ],
+   "contacts_ui": [
+    {
+     "post_id": "playstore-c407bec319",
+     "text": "far far harder to enter split transactions with my roommate via camera"
+    },
+    {
+     "post_id": "playstore-63634f11b0",
+     "text": "asking to share contact details is nonsensical"
+    }
+   ],
+   "other": [
+    {
+     "post_id": "playstore-6a37fceceb",
+     "text": "option to choose the Settle up direction"
+    },
+    {
+     "post_id": "playstore-8e8f85e951",
+     "text": "Cannot copy a comment posted in an expense"
+    }
+   ]
+  },
+  "why": {
+   "other": [
+    {
+     "post_id": "playstore-35d6c02d07",
+     "text": "Very hard to decifer what you owe"
+    }
+   ]
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "title": "Paid, but never recorded",
+   "claim": "The money was paid outside Splitwise (UPI or cash), but nobody recorded it, so the expense still looks open.",
+   "for_post_ids": [
+    "playstore-beaf761eeb",
+    "playstore-ad9c7efe91",
+    "playstore-087d60aead",
+    "playstore-fdb1c9b5db",
+    "playstore-f5ea4c7f58",
+    "playstore-da9505cef0",
+    "playstore-0400392566"
+   ],
+   "against_post_ids": [
+    "playstore-7404461875",
+    "playstore-dc79762834"
+   ],
+   "quotes_for": [
+    {
+     "post_id": "playstore-beaf761eeb",
+     "text": "does not track all the payments"
+    },
+    {
+     "post_id": "playstore-fdb1c9b5db",
+     "text": "Record a payment is hard to find"
+    }
+   ],
+   "quotes_against": [
+    {
+     "post_id": "playstore-dc79762834",
+     "text": "We also appreciated the option to make the payments outside the app"
+    }
+   ],
+   "review_gap": "Only 2 of the reviews found describe an actual payment going missing. The first quote is about UPI payments.",
+   "metric_effect": "The metric reads too low, because the money moved but the expense still looks open.",
+   "interview_question": "Open your oldest unsettled expense. Has that money already been paid?",
+   "wrong_if": "Most people say no."
+  },
+  {
+   "id": "H2",
+   "title": "Paying means leaving Splitwise",
+   "claim": "Splitwise shows what is owed, but paying happens in another app, and people drop off in between.",
+   "for_post_ids": [
+    "playstore-4d960a348d",
+    "playstore-a8cc8bafa4",
+    "playstore-d472640caf",
+    "playstore-7ca77db7e5",
+    "playstore-551ea165f8",
+    "playstore-0a93597e75",
+    "playstore-9be97bf578",
+    "playstore-efe28565fc",
+    "playstore-2d90774b2b",
+    "playstore-8e8f85e951",
+    "playstore-2a40ab8d42",
+    "playstore-6b4e67a913",
+    "playstore-ad894ee8e7",
+    "playstore-e9a4240f4e",
+    "playstore-3b48193ae6",
+    "playstore-2b00b91360",
+    "playstore-cbe58bf1d8",
+    "playstore-72b01131f0",
+    "playstore-bfebe09e11",
+    "playstore-9c3c72005d",
+    "playstore-82120983cf"
+   ],
+   "against_post_ids": [
+    "playstore-dc79762834",
+    "playstore-2fcea34119",
+    "playstore-4662cd296c"
+   ],
+   "quotes_for": [
+    {
+     "post_id": "playstore-4d960a348d",
+     "text": "easier if the UPI Apps were redirected directly"
+    },
+    {
+     "post_id": "playstore-0a93597e75",
+     "text": "you end up having to swap details and do it all manually anyway"
+    }
+   ],
+   "quotes_against": [
+    {
+     "post_id": "playstore-4662cd296c",
+     "text": "Zelle is faster"
+    }
+   ],
+   "review_gap": "Only 1 of the reviews found mentions UPI. Many are about foreign banks or Venmo.",
+   "metric_effect": "People who meant to pay drop off, so settling slips past day 7.",
+   "interview_question": "Last time you paid a flatmate back late, had you opened Splitwise or your UPI app before that day?",
+   "wrong_if": "They never tried to pay earlier."
+  },
+  {
+   "id": "H3",
+   "title": "They doubt the balance",
+   "claim": "People hold off because they can't follow, or don't trust, what Splitwise says they owe.",
+   "for_post_ids": [
+    "playstore-08efb66e14",
+    "playstore-1672adeba5",
+    "playstore-ad6cc8b4a8",
+    "playstore-898d77eef4",
+    "playstore-c86f514c64",
+    "playstore-dd3e3af63d",
+    "playstore-0289984cd2",
+    "playstore-9df5d79af2",
+    "playstore-9c274c5e88",
+    "playstore-cc8077f393",
+    "playstore-d7caf79d55",
+    "playstore-e8953e591d",
+    "playstore-8bb553d81a",
+    "playstore-c8c4459af7",
+    "playstore-c863fd1d1d",
+    "playstore-e9721b3a4a",
+    "playstore-d7c15f9d16",
+    "playstore-459b62d1ba",
+    "playstore-35d6c02d07",
+    "playstore-f3f3bfae38",
+    "playstore-ac22df1b79",
+    "playstore-4d1d2fa357",
+    "playstore-9df9cbbe93",
+    "playstore-f9f7f35c5e"
+   ],
+   "against_post_ids": [
+    "playstore-3d07cdb5f2",
+    "playstore-901a59e815",
+    "playstore-14861a835d",
+    "playstore-c5ba39d0ff",
+    "playstore-3d5ac6d95e",
+    "playstore-0c0aa152dd",
+    "playstore-de508a6da0",
+    "playstore-17133208c5",
+    "playstore-220dcce236",
+    "playstore-4cbe890d42",
+    "playstore-f76a26406b",
+    "playstore-a9666cac06"
+   ],
+   "quotes_for": [
+    {
+     "post_id": "playstore-8bb553d81a",
+     "text": "I always get confused about how much I need to pay"
+    },
+    {
+     "post_id": "playstore-f3f3bfae38",
+     "text": "it is giving wrong shares of each roomies"
+    }
+   ],
+   "quotes_against": [
+    {
+     "post_id": "playstore-901a59e815",
+     "text": "there's always a clear total per month so that there's no confusion"
+    }
+   ],
+   "review_gap": "No review says the doubt delayed a payment.",
+   "metric_effect": "One disputed entry could hold up a whole group's balance.",
+   "interview_question": "For the last one you paid late, did you know the exact amount, and did you agree with it?",
+   "wrong_if": "They knew the amount and agreed with it."
+  },
+  {
+   "id": "H4",
+   "title": "They wait and settle in one go",
+   "claim": "People let expenses pile up and settle at a natural point, such as month end, rent day or the end of a trip.",
+   "for_post_ids": [
+    "playstore-14861a835d",
+    "playstore-1ea9991a7b",
+    "playstore-83ef1b620d",
+    "playstore-33f407f628",
+    "playstore-25cdf1003d",
+    "playstore-9c3af00618"
+   ],
+   "against_post_ids": [
+    "playstore-f88b011504",
+    "playstore-b1d56ac23e",
+    "playstore-c2a824039e",
+    "playstore-5ae5f4bdd3"
+   ],
+   "quotes_for": [
+    {
+     "post_id": "playstore-14861a835d",
+     "text": "paying me back later in a lump sum"
+    },
+    {
+     "post_id": "playstore-25cdf1003d",
+     "text": "We reached an equilibrium at some point and pretty much stopped using it"
+    }
+   ],
+   "quotes_against": [
+    {
+     "post_id": "playstore-5ae5f4bdd3",
+     "text": "I tend to do my finances at the end of the week or month"
+    }
+   ],
+   "review_gap": "The reviews counted against seem to enter expenses late too, so the 7-day clock would also start late. No review says a sum was too small to bother settling.",
+   "metric_effect": "With monthly settling, anything added more than 7 days before settling day fails, even in a happy group.",
+   "interview_question": "When did you last settle up, and what made you do it that day?",
+   "wrong_if": "There was no regular date, trip end or rent day."
+  },
+  {
+   "id": "H5",
+   "title": "Nobody pushes",
+   "claim": "The person who is owed doesn't ask, and the person who owes feels no pressure to pay.",
+   "for_post_ids": [
+    "playstore-563a67a23a",
+    "playstore-8cf6f0988d",
+    "playstore-0d875cd303"
+   ],
+   "against_post_ids": [
+    "playstore-07f3d86a3e",
+    "playstore-6f529092dd",
+    "playstore-41cbdac64c",
+    "playstore-bfcd626b5e",
+    "playstore-394dd380e8"
+   ],
+   "quotes_for": [
+    {
+     "post_id": "playstore-563a67a23a",
+     "text": "dost paise waps nahi bhejte kabhi"
+    },
+    {
+     "post_id": "playstore-0d875cd303",
+     "text": "there should be an option to settle money owed through \"Forgive\" or \"Bad Debt\""
+    }
+   ],
+   "quotes_against": [
+    {
+     "post_id": "playstore-41cbdac64c",
+     "text": "individuals in our group raced each other to pay the expenses"
+    },
+    {
+     "post_id": "playstore-07f3d86a3e",
+     "text": "Makes the whole process less awkward"
+    }
+   ],
+   "review_gap": "No review evidence that anyone felt awkward asking. One of the reviews counted for is a joke. The first quote means: friends never send the money back.",
+   "metric_effect": "Expenses stay open indefinitely, not just a few days late.",
+   "interview_question": "Think of someone who paid you back late. Did you ask them, and how soon did they pay?",
+   "wrong_if": "They asked early and it still dragged."
+  },
+  {
+   "id": "H6",
+   "title": "They don't notice they owe",
+   "claim": "The person who owes doesn't see the expense or the reminder.",
+   "for_post_ids": [
+    "playstore-d20dc59e26",
+    "playstore-197ac70dce",
+    "playstore-9209ea8480",
+    "playstore-a133813651",
+    "playstore-9078beeb61",
+    "playstore-e4c26f129e",
+    "playstore-ea7b98798c"
+   ],
+   "against_post_ids": [
+    "playstore-aacd9dcf4c",
+    "playstore-c7b7173f87"
+   ],
+   "quotes_for": [
+    {
+     "post_id": "playstore-d20dc59e26",
+     "text": "my friends have to text me to remind me to look into splitwise now"
+    }
+   ],
+   "quotes_against": [
+    {
+     "post_id": "playstore-aacd9dcf4c",
+     "text": "give reminder too"
+    }
+   ],
+   "review_gap": "Only 1 of the reviews found says they stopped seeing reminders. The rest only complain about spammy notifications.",
+   "metric_effect": "The 7 days pass before the person knows they owe anything.",
+   "interview_question": "Without opening the app, what do you owe right now? (Then check together.)",
+   "wrong_if": "They already knew."
+  },
+  {
+   "id": "H7",
+   "title": "They can't pay yet",
+   "claim": "The person who owes is short of money until salary or pocket money arrives.",
+   "for_post_ids": [],
+   "against_post_ids": [],
+   "quotes_for": [],
+   "quotes_against": [],
+   "review_gap": "No review evidence. Nobody mentions waiting for salary or pocket money. Included because it is the direct rival to the idea that flatmates can pay but don't.",
+   "metric_effect": "Settling would bunch up after payday, and reminders wouldn't help much.",
+   "interview_question": "While that expense was open, did you spend a similar amount on something else?",
+   "wrong_if": "They had the money and spent it elsewhere."
+  },
+  {
+   "id": "H8",
+   "title": "The list of expenses is incomplete",
+   "claim": "The group holds off settling, or abandons Splitwise, because not everything could be added.",
+   "for_post_ids": [
+    "playstore-b1d09eb0e4",
+    "playstore-26fdd7dee2",
+    "playstore-61c5100603",
+    "playstore-a81e056d5c",
+    "playstore-a53b3d90e0",
+    "playstore-0ed0501ee5",
+    "playstore-5bf607b58e",
+    "playstore-24949c8e2a",
+    "playstore-261c86d68d",
+    "playstore-c3d8da59cb",
+    "playstore-f88b011504",
+    "playstore-a548d8455b",
+    "playstore-fa8534cdf1",
+    "playstore-4a4d76c3e6"
+   ],
+   "against_post_ids": [
+    "playstore-e1bc92033d",
+    "playstore-16fb81edb2",
+    "playstore-69a5ef93bd",
+    "playstore-470a26fd65",
+    "playstore-42faf3047e",
+    "playstore-1a90213486"
+   ],
+   "quotes_for": [
+    {
+     "post_id": "playstore-61c5100603",
+     "text": "Half way, it will stop you"
+    },
+    {
+     "post_id": "playstore-0ed0501ee5",
+     "text": "Can't wait to delete as soon as we're home from this trip"
+    }
+   ],
+   "quotes_against": [
+    {
+     "post_id": "playstore-42faf3047e",
+     "text": "Free version is usually more than enough"
+    }
+   ],
+   "review_gap": "Many reviews mention the daily limit, but none says it delayed settling.",
+   "metric_effect": "Blocked expenses never enter the metric. It only suffers if people hold off on expenses already added, or abandon the group.",
+   "interview_question": "When you last settled late, was anything missing from Splitwise?",
+   "wrong_if": "Everything was already in."
+  }
+ ]
+}

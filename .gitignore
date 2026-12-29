@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Collected data (raw reviews, survey answers): kept local, never committed
+/data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Next.js / Node (web/)
+node_modules/
+.next/
+out/
+web/.vercel/
+.vercel/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# golden sheets hold review text (T23); golden_ids.txt and LABELLING.md stay tracked
+golden/*.csv
+!golden/score.csv
+
+# previous project, reference only: holds a survey answer and a local path (T28)
+/attempt1/

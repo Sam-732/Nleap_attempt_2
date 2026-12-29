@@ -1,0 +1,4 @@
+requests==2.32.3
+python-dotenv==1.0.1
+jsonschema==4.23.0
+google-play-scraper==1.2.7

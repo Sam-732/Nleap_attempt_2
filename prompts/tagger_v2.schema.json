@@ -1,0 +1,196 @@
+{
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "post_id": {
+            "type": "string"
+          },
+          "relevant": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "country": {
+            "type": "string",
+            "enum": [
+              "india",
+              "other",
+              "unclear"
+            ]
+          },
+          "hit_daily_limit": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "other_paywall_complaint": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "app_issue": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "daily_limit",
+                "paywall_pro",
+                "ads_wait_timer",
+                "splitwise_pay",
+                "sync_bug",
+                "contacts_ui",
+                "other"
+              ]
+            }
+          },
+          "group_type": {
+            "type": "string",
+            "enum": [
+              "trip",
+              "flatmates",
+              "colleagues",
+              "couple",
+              "family",
+              "unclear"
+            ]
+          },
+          "writer_role": {
+            "type": "string",
+            "enum": [
+              "paid",
+              "owes",
+              "both",
+              "onlooker",
+              "unclear"
+            ]
+          },
+          "group_size": {
+            "type": "string",
+            "enum": [
+              "2",
+              "3-5",
+              "6+",
+              "unclear"
+            ]
+          },
+          "amount_band": {
+            "type": "string",
+            "enum": [
+              "under500",
+              "500-5000",
+              "over5000",
+              "unclear"
+            ]
+          },
+          "stuck_stage": {
+            "type": "string",
+            "enum": [
+              "adding",
+              "seeing_believing",
+              "acting",
+              "paying",
+              "marking_settled",
+              "not_stuck",
+              "unclear"
+            ]
+          },
+          "settle_method": {
+            "type": "string",
+            "enum": [
+              "in_app",
+              "upi_outside",
+              "cash",
+              "not_settled",
+              "unclear"
+            ]
+          },
+          "paid_not_marked": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unclear"
+            ]
+          },
+          "time_to_settle": {
+            "type": "string",
+            "enum": [
+              "same_day",
+              "within_week",
+              "weeks",
+              "months",
+              "never",
+              "unclear"
+            ]
+          },
+          "why": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "hassle_mid_trip",
+                "wait_till_end",
+                "cant_pay_yet",
+                "small_amount_petty",
+                "doubt_balance",
+                "awkward_to_ask",
+                "other"
+              ]
+            }
+          },
+          "why_other_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "settled_quietly": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no"
+            ]
+          },
+          "quote": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "post_id",
+          "relevant",
+          "country",
+          "hit_daily_limit",
+          "other_paywall_complaint",
+          "app_issue",
+          "group_type",
+          "writer_role",
+          "group_size",
+          "amount_band",
+          "stuck_stage",
+          "settle_method",
+          "paid_not_marked",
+          "time_to_settle",
+          "why",
+          "why_other_note",
+          "settled_quietly",
+          "quote"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "results"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "post_id": { "type": "string" },
+          "relevant": { "type": "string", "enum": ["yes", "no"] }
+        },
+        "required": ["post_id", "relevant"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["results"],
+  "additionalProperties": false
+}

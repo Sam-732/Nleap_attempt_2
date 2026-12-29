@@ -1,0 +1,22 @@
+# Golden set (D1.6). Frozen: never re-picked, never used for prompt tuning.
+# Picked by scripts/pick_ids.py, seed 42, 4 per star, Hinglish included where available.
+playstore-563a67a23a
+playstore-00f46988c4
+playstore-a39863db90
+playstore-40993f9b75
+playstore-cb2f9ea7cb
+playstore-a53b3d90e0
+playstore-3f526a4858
+playstore-3bc3a4d955
+playstore-ec1cff2e00
+playstore-d787be4d2b
+playstore-86da6885b4
+playstore-b2d44a6cf9
+playstore-35b8cc7d98
+playstore-c8f071f2bb
+playstore-623b7dca0e
+playstore-ad9c7efe91
+playstore-3350df3eaa
+playstore-f23a564627
+playstore-c73ae2a66b
+playstore-69a5ef93bd

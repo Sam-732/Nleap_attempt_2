@@ -1,0 +1,1132 @@
+{
+  "generated_on": "2026-12-29",
+  "product": "Splitwise (India)",
+  "metric": "% of shared expenses fully settled within 7 days of being added",
+  "source": {
+    "name": "Google Play reviews (Android only)",
+    "first_date": "2026-02-02",
+    "last_date": "2026-12-20",
+    "undated": 4
+  },
+  "tagging": {
+    "stage1": "relevance_v1",
+    "stage2": "tagger_v3",
+    "models": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ]
+  },
+  "base": {
+    "reviews_tagged": 803,
+    "relevant": 583,
+    "relevant_outside_india_excluded": 16,
+    "counted": 567
+  },
+  "thin_evidence_rule": "any count under 10, including 0",
+  "limits": [
+    "Reviews don't measure actual usage. Counts show what people wrote about, not how many people do it.",
+    "No review says how long a shared expense stayed open, so nothing here measures the 7-day metric.",
+    "The tagger rarely finds a reason for not settling: it matched none of the reasons labelled by hand in the golden set. The why counts are not evidence that reasons are rare.",
+    "Most reviews don't state a group type or a country. Some reviews from outside India are still counted.",
+    "App issues can overlap: one review can have several, so those counts don't add up to the total."
+  ],
+  "counts": {
+    "group_type": {
+      "multi_select": false,
+      "values": {
+        "trip": {
+          "count": 71,
+          "label": null,
+          "quotes": [
+            {
+              "text": "Excellent app when doing trips with group of friends",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=4eea0871-b74a-4300-9c62-15265ca942c7",
+              "stars": 5,
+              "post_id": "playstore-3d5ac6d95e"
+            },
+            {
+              "text": "avoids the headaches of friends trying to sort out travel costs",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=adef9b7c-1542-483d-8f7f-91a0f6d46878",
+              "stars": 5,
+              "post_id": "playstore-0774f95429"
+            }
+          ]
+        },
+        "flatmates": {
+          "count": 11,
+          "label": null,
+          "quotes": [
+            {
+              "text": "perfect for renters and roommates",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=43ca470f-d71d-467f-a4e9-cf36c3368008",
+              "stars": 5,
+              "post_id": "playstore-901a59e815"
+            },
+            {
+              "text": "splitting utilities with a housemate",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=89d311b0-7c6f-4f24-8852-25dfe0956cd9",
+              "stars": 5,
+              "post_id": "playstore-23922251e4"
+            }
+          ]
+        },
+        "colleagues": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "couple": {
+          "count": 1,
+          "label": "thin evidence",
+          "quotes": [
+            {
+              "text": "My wife and I used to use this app regularly",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=70cef727-04e5-43ad-985e-76379941b5f9",
+              "stars": 1,
+              "post_id": "playstore-25cdf1003d"
+            }
+          ]
+        },
+        "family": {
+          "count": 5,
+          "label": "thin evidence",
+          "quotes": [
+            {
+              "text": "Not user friendly for families that just want to track bills",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=aa2e0ee4-c048-407d-9167-39ebc4b03198",
+              "stars": 1,
+              "post_id": "playstore-88dce351cd"
+            },
+            {
+              "text": "split up expenses between family and friends",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=76354489-7c8a-4455-8159-9762318a87b8",
+              "stars": 5,
+              "post_id": "playstore-ae883aeef2"
+            }
+          ]
+        },
+        "unclear": {
+          "count": 479,
+          "label": null,
+          "quotes": []
+        }
+      }
+    },
+    "stuck_stage": {
+      "multi_select": false,
+      "values": {
+        "adding": {
+          "count": 214,
+          "label": null,
+          "quotes": [
+            {
+              "text": "can't even add expenses more than 4 entries in a day",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=3911f09e-8df6-49b9-8ce3-febca935b00b",
+              "stars": 1,
+              "post_id": "playstore-3b68ff8ca3"
+            },
+            {
+              "text": "you cant add anyone new to the expense",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=8c482870-b3e9-40b7-9ace-0af0b4e62948",
+              "stars": 3,
+              "post_id": "playstore-85a46aef41"
+            }
+          ]
+        },
+        "seeing_believing": {
+          "count": 21,
+          "label": null,
+          "quotes": [
+            {
+              "text": "most all calcs are wrong and people owing wrong people",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=35f70874-30f6-4332-a29c-5fdaedf05981",
+              "stars": 1,
+              "post_id": "playstore-cc8077f393"
+            },
+            {
+              "text": "showing owe balance of only 1 member whereas we have 3 members",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=bf711398-3302-4601-9c80-2ff320c60127",
+              "stars": 3,
+              "post_id": "playstore-08efb66e14"
+            }
+          ]
+        },
+        "acting": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "paying": {
+          "count": 19,
+          "label": null,
+          "quotes": [
+            {
+              "text": "making payments is highly frustrating",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=c91df16b-cb6d-45af-9ae8-9329e586973b",
+              "stars": 3,
+              "post_id": "playstore-ad894ee8e7"
+            },
+            {
+              "text": "no money would be sent and that the change was only to the balance recorded in the app",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=64ef41c4-4fa6-4aa6-aae1-f4b40498a797",
+              "stars": 2,
+              "post_id": "playstore-2d90774b2b"
+            }
+          ]
+        },
+        "marking_settled": {
+          "count": 3,
+          "label": "thin evidence",
+          "quotes": [
+            {
+              "text": "Record a payment is hard to find",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=b8bfef4a-c010-4052-a999-cd7467c4d81c",
+              "stars": 2,
+              "post_id": "playstore-fdb1c9b5db"
+            },
+            {
+              "text": "had to settle a payment to add a another payment",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=6b8e7dc6-6137-46a2-9a95-62ea80cafcff",
+              "stars": 3,
+              "post_id": "playstore-f5ea4c7f58"
+            }
+          ]
+        },
+        "not_stuck": {
+          "count": 3,
+          "label": "thin evidence",
+          "quotes": [
+            {
+              "text": "easily settled up afterwards",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=470d99dd-8845-44b6-b2d4-2c4dea9013ff",
+              "stars": 5,
+              "post_id": "playstore-83ef1b620d"
+            },
+            {
+              "text": "all are dues were kept perfectly calculated and settled",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=09d2f4e5-e1e7-4785-9370-c0c7e9f591d3",
+              "stars": 4,
+              "post_id": "playstore-4cbe890d42"
+            }
+          ]
+        },
+        "unclear": {
+          "count": 307,
+          "label": null,
+          "quotes": []
+        }
+      }
+    },
+    "app_issue": {
+      "multi_select": true,
+      "values": {
+        "daily_limit": {
+          "count": 170,
+          "label": null,
+          "quotes": [
+            {
+              "text": "You can't add more than 3 expenses per day",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=c975a023-1371-4f30-9a40-16452e4f8e79",
+              "stars": 1,
+              "post_id": "playstore-bb5f07d744"
+            },
+            {
+              "text": "limited the number of expenses you can add",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=f43aada4-a258-499c-b94a-5bdf995b136e",
+              "stars": 1,
+              "post_id": "playstore-456c3ca885"
+            }
+          ]
+        },
+        "paywall_pro": {
+          "count": 137,
+          "label": null,
+          "quotes": [
+            {
+              "text": "pushy about subscribing to the paid version",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=01cb8176-4499-4ef0-87a3-7e9dc5377812",
+              "stars": 1,
+              "post_id": "playstore-243c25af37"
+            },
+            {
+              "text": "basic functionality is now behind a paywall",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=c441797f-2e9f-4763-a118-a0016143d1fb",
+              "stars": 1,
+              "post_id": "playstore-90c506beb6"
+            }
+          ]
+        },
+        "ads_wait_timer": {
+          "count": 57,
+          "label": null,
+          "quotes": [
+            {
+              "text": "showing an ad before you can enter a transaction",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=0fb664b9-ce6d-4b18-afed-ec5b3bf1913e",
+              "stars": 1,
+              "post_id": "playstore-0ed0501ee5"
+            },
+            {
+              "text": "you need to wait 10 seconds after hitting add expense",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=4cf1f1df-7364-4db7-87f2-6c43ce60a59a",
+              "stars": 1,
+              "post_id": "playstore-f88b011504"
+            }
+          ]
+        },
+        "splitwise_pay": {
+          "count": 23,
+          "label": null,
+          "quotes": [
+            {
+              "text": "It takes 5 days to get your money",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=0595b9b3-d6b6-4aec-8bf5-2f9b8c7cdf6c",
+              "stars": 1,
+              "post_id": "playstore-e1f77eff97"
+            },
+            {
+              "text": "Payments default to splitwise pay, which nobody prefers",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=6425e373-8c51-47e2-8ff4-d169621f14d0",
+              "stars": 2,
+              "post_id": "playstore-a1e14adceb"
+            }
+          ]
+        },
+        "sync_bug": {
+          "count": 19,
+          "label": null,
+          "quotes": [
+            {
+              "text": "wrong calculations of split expenses",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=d64c4e3b-8e11-49e7-a321-7b9866fa1217",
+              "stars": 1,
+              "post_id": "playstore-dd3e3af63d"
+            },
+            {
+              "text": "total keep going to the wrong person",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=4920cade-24a2-4727-b637-a4617ae801f3",
+              "stars": 1,
+              "post_id": "playstore-0289984cd2"
+            }
+          ]
+        },
+        "contacts_ui": {
+          "count": 17,
+          "label": null,
+          "quotes": [
+            {
+              "text": "far far harder to enter split transactions with my roommate via camera",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=f3f434e3-ac29-4578-9332-d2f5b0fef5d1",
+              "stars": 3,
+              "post_id": "playstore-c407bec319"
+            },
+            {
+              "text": "asking to share contact details is nonsensical",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=2b379a89-6e82-4de4-856a-130684a314d7",
+              "stars": 1,
+              "post_id": "playstore-63634f11b0"
+            }
+          ]
+        },
+        "other": {
+          "count": 41,
+          "label": null,
+          "quotes": [
+            {
+              "text": "option to choose the Settle up direction",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=6cc297e2-8c08-4eeb-a2a3-25bfbe0a910c",
+              "stars": 5,
+              "post_id": "playstore-6a37fceceb"
+            },
+            {
+              "text": "Cannot copy a comment posted in an expense",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=2135b58b-c7d0-4d35-8d6c-120fc44674a1",
+              "stars": 3,
+              "post_id": "playstore-8e8f85e951"
+            }
+          ]
+        },
+        "none": {
+          "count": 194,
+          "label": null,
+          "quotes": []
+        }
+      }
+    },
+    "why": {
+      "multi_select": true,
+      "values": {
+        "hassle_mid_trip": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "wait_till_end": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "cant_pay_yet": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "small_amount_petty": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "doubt_balance": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "awkward_to_ask": {
+          "count": 0,
+          "label": "thin evidence",
+          "quotes": []
+        },
+        "other": {
+          "count": 1,
+          "label": "thin evidence",
+          "quotes": [
+            {
+              "text": "Very hard to decifer what you owe",
+              "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=788bd9fc-a059-4c43-8629-aae02c8cf9fb",
+              "stars": 1,
+              "post_id": "playstore-35d6c02d07"
+            }
+          ]
+        },
+        "none": {
+          "count": 566,
+          "label": null,
+          "quotes": []
+        }
+      }
+    }
+  },
+  "group_type_x_stuck_stage_x_why": {
+    "note": "Combinations that are not listed have 0 reviews (thin evidence).",
+    "cells": [
+      {
+        "group_type": "unclear",
+        "stuck_stage": "unclear",
+        "why": "none",
+        "count": 234,
+        "label": null
+      },
+      {
+        "group_type": "unclear",
+        "stuck_stage": "adding",
+        "why": "none",
+        "count": 204,
+        "label": null
+      },
+      {
+        "group_type": "trip",
+        "stuck_stage": "unclear",
+        "why": "none",
+        "count": 58,
+        "label": null
+      },
+      {
+        "group_type": "unclear",
+        "stuck_stage": "seeing_believing",
+        "why": "none",
+        "count": 20,
+        "label": null
+      },
+      {
+        "group_type": "unclear",
+        "stuck_stage": "paying",
+        "why": "none",
+        "count": 17,
+        "label": null
+      },
+      {
+        "group_type": "flatmates",
+        "stuck_stage": "unclear",
+        "why": "none",
+        "count": 9,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "trip",
+        "stuck_stage": "adding",
+        "why": "none",
+        "count": 8,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "family",
+        "stuck_stage": "unclear",
+        "why": "none",
+        "count": 5,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "unclear",
+        "stuck_stage": "marking_settled",
+        "why": "none",
+        "count": 3,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "trip",
+        "stuck_stage": "not_stuck",
+        "why": "none",
+        "count": 3,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "trip",
+        "stuck_stage": "paying",
+        "why": "none",
+        "count": 2,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "flatmates",
+        "stuck_stage": "adding",
+        "why": "none",
+        "count": 2,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "couple",
+        "stuck_stage": "unclear",
+        "why": "none",
+        "count": 1,
+        "label": "thin evidence"
+      },
+      {
+        "group_type": "unclear",
+        "stuck_stage": "seeing_believing",
+        "why": "other",
+        "count": 1,
+        "label": "thin evidence"
+      }
+    ]
+  },
+  "golden_set": {
+    "posts": 20,
+    "tagger": "tagger_v3",
+    "fields": {
+      "relevant": {
+        "agree": 11,
+        "scored": 20,
+        "agreement_pct": 55,
+        "always_most_common_pct": 55,
+        "most_common_label": "no"
+      },
+      "group_type": {
+        "agree": 18,
+        "scored": 20,
+        "agreement_pct": 90,
+        "always_most_common_pct": 90,
+        "most_common_label": "unclear"
+      },
+      "stuck_stage": {
+        "agree": 15,
+        "scored": 20,
+        "agreement_pct": 75,
+        "always_most_common_pct": 70,
+        "most_common_label": "unclear"
+      },
+      "why": {
+        "agree": 12,
+        "scored": 19,
+        "agreement_pct": 63,
+        "always_most_common_pct": 63,
+        "most_common_label": "none",
+        "values_labelled": 8,
+        "values_model": 0,
+        "values_in_both": 0
+      },
+      "app_issue": {
+        "agree": 8,
+        "scored": 20,
+        "agreement_pct": 40,
+        "always_most_common_pct": 60,
+        "most_common_label": "none",
+        "values_labelled": 9,
+        "values_model": 12,
+        "values_in_both": 2
+      },
+      "hit_daily_limit": {
+        "agree": 19,
+        "scored": 20,
+        "agreement_pct": 95,
+        "always_most_common_pct": 85,
+        "most_common_label": "no"
+      },
+      "settled_quietly": {
+        "agree": 18,
+        "scored": 20,
+        "agreement_pct": 90,
+        "always_most_common_pct": 90,
+        "most_common_label": "no"
+      }
+    },
+    "stage1_relevance": {
+      "agree": 12,
+      "scored": 20,
+      "agreement_pct": 60
+    },
+    "note": "20 posts labelled by hand, so one post is 5 points. Compare each score with always_most_common_pct, the score for always giving the most common label."
+  },
+  "hypotheses": {
+    "note": "Order is not a ranking and no hypothesis is preferred. Evidence was found by one reader going through all 803 reviews, not by the tagger. 'For' means a review describes the problem, not that it delayed a payment.",
+    "items": [
+      {
+        "id": "H1",
+        "title": "Paid, but never recorded",
+        "claim": "The money was paid outside Splitwise (UPI or cash), but nobody recorded it, so the expense still looks open.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 6,
+              "label": "thin evidence",
+              "count_before_country_rule": 7,
+              "post_ids": [
+                "playstore-beaf761eeb",
+                "playstore-087d60aead",
+                "playstore-fdb1c9b5db",
+                "playstore-f5ea4c7f58",
+                "playstore-da9505cef0",
+                "playstore-0400392566"
+              ]
+            },
+            "against": {
+              "count": 2,
+              "label": "thin evidence",
+              "count_before_country_rule": 2,
+              "post_ids": [
+                "playstore-7404461875",
+                "playstore-dc79762834"
+              ]
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [
+          {
+            "text": "does not track all the payments",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=4baff57d-a359-4acb-85b1-dba5449000fa",
+            "stars": 1,
+            "post_id": "playstore-beaf761eeb"
+          },
+          {
+            "text": "Record a payment is hard to find",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=b8bfef4a-c010-4052-a999-cd7467c4d81c",
+            "stars": 2,
+            "post_id": "playstore-fdb1c9b5db"
+          }
+        ],
+        "quotes_against": [
+          {
+            "text": "We also appreciated the option to make the payments outside the app",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=823cbe49-c181-498a-84f3-df0d24323907",
+            "stars": 5,
+            "post_id": "playstore-dc79762834"
+          }
+        ],
+        "review_gap": "Only 2 of the reviews found describe an actual payment going missing. The first quote is about UPI payments.",
+        "metric_effect": "The metric reads too low, because the money moved but the expense still looks open.",
+        "interview_question": "Open your oldest unsettled expense. Has that money already been paid?",
+        "wrong_if": "Most people say no."
+      },
+      {
+        "id": "H2",
+        "title": "Paying means leaving Splitwise",
+        "claim": "Splitwise shows what is owed, but paying happens in another app, and people drop off in between.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 21,
+              "label": null,
+              "count_before_country_rule": 21,
+              "post_ids": [
+                "playstore-4d960a348d",
+                "playstore-a8cc8bafa4",
+                "playstore-d472640caf",
+                "playstore-7ca77db7e5",
+                "playstore-551ea165f8",
+                "playstore-0a93597e75",
+                "playstore-9be97bf578",
+                "playstore-efe28565fc",
+                "playstore-2d90774b2b",
+                "playstore-8e8f85e951",
+                "playstore-2a40ab8d42",
+                "playstore-6b4e67a913",
+                "playstore-ad894ee8e7",
+                "playstore-e9a4240f4e",
+                "playstore-3b48193ae6",
+                "playstore-2b00b91360",
+                "playstore-cbe58bf1d8",
+                "playstore-72b01131f0",
+                "playstore-bfebe09e11",
+                "playstore-9c3c72005d",
+                "playstore-82120983cf"
+              ]
+            },
+            "against": {
+              "count": 3,
+              "label": "thin evidence",
+              "count_before_country_rule": 3,
+              "post_ids": [
+                "playstore-dc79762834",
+                "playstore-2fcea34119",
+                "playstore-4662cd296c"
+              ]
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [
+          {
+            "text": "easier if the UPI Apps were redirected directly",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=78376218-cad4-4bbb-aa07-f256d4b57a0a",
+            "stars": 4,
+            "post_id": "playstore-4d960a348d"
+          },
+          {
+            "text": "you end up having to swap details and do it all manually anyway",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=10df4d9e-49ab-423a-97ec-71dd0e807a11",
+            "stars": 1,
+            "post_id": "playstore-0a93597e75"
+          }
+        ],
+        "quotes_against": [
+          {
+            "text": "Zelle is faster",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=880d9adf-84dd-48c9-aa4f-c8fe9f1bdbaa",
+            "stars": 1,
+            "post_id": "playstore-4662cd296c"
+          }
+        ],
+        "review_gap": "Only 1 of the reviews found mentions UPI. Many are about foreign banks or Venmo.",
+        "metric_effect": "People who meant to pay drop off, so settling slips past day 7.",
+        "interview_question": "Last time you paid a flatmate back late, had you opened Splitwise or your UPI app before that day?",
+        "wrong_if": "They never tried to pay earlier."
+      },
+      {
+        "id": "H3",
+        "title": "They doubt the balance",
+        "claim": "People hold off because they can't follow, or don't trust, what Splitwise says they owe.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 24,
+              "label": null,
+              "count_before_country_rule": 24,
+              "post_ids": [
+                "playstore-08efb66e14",
+                "playstore-1672adeba5",
+                "playstore-ad6cc8b4a8",
+                "playstore-898d77eef4",
+                "playstore-c86f514c64",
+                "playstore-dd3e3af63d",
+                "playstore-0289984cd2",
+                "playstore-9df5d79af2",
+                "playstore-9c274c5e88",
+                "playstore-cc8077f393",
+                "playstore-d7caf79d55",
+                "playstore-e8953e591d",
+                "playstore-8bb553d81a",
+                "playstore-c8c4459af7",
+                "playstore-c863fd1d1d",
+                "playstore-e9721b3a4a",
+                "playstore-d7c15f9d16",
+                "playstore-459b62d1ba",
+                "playstore-35d6c02d07",
+                "playstore-f3f3bfae38",
+                "playstore-ac22df1b79",
+                "playstore-4d1d2fa357",
+                "playstore-9df9cbbe93",
+                "playstore-f9f7f35c5e"
+              ]
+            },
+            "against": {
+              "count": 12,
+              "label": null,
+              "count_before_country_rule": 12,
+              "post_ids": [
+                "playstore-3d07cdb5f2",
+                "playstore-901a59e815",
+                "playstore-14861a835d",
+                "playstore-c5ba39d0ff",
+                "playstore-3d5ac6d95e",
+                "playstore-0c0aa152dd",
+                "playstore-de508a6da0",
+                "playstore-17133208c5",
+                "playstore-220dcce236",
+                "playstore-4cbe890d42",
+                "playstore-f76a26406b",
+                "playstore-a9666cac06"
+              ]
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [
+          {
+            "text": "I always get confused about how much I need to pay",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=fc76b70c-d36b-4a2d-9821-331b184e5415",
+            "stars": 1,
+            "post_id": "playstore-8bb553d81a"
+          },
+          {
+            "text": "it is giving wrong shares of each roomies",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=bdc7570b-c833-4150-886c-09f9ab1bbee6",
+            "stars": 1,
+            "post_id": "playstore-f3f3bfae38"
+          }
+        ],
+        "quotes_against": [
+          {
+            "text": "there's always a clear total per month so that there's no confusion",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=43ca470f-d71d-467f-a4e9-cf36c3368008",
+            "stars": 5,
+            "post_id": "playstore-901a59e815"
+          }
+        ],
+        "review_gap": "No review says the doubt delayed a payment.",
+        "metric_effect": "One disputed entry could hold up a whole group's balance.",
+        "interview_question": "For the last one you paid late, did you know the exact amount, and did you agree with it?",
+        "wrong_if": "They knew the amount and agreed with it."
+      },
+      {
+        "id": "H4",
+        "title": "They wait and settle in one go",
+        "claim": "People let expenses pile up and settle at a natural point, such as month end, rent day or the end of a trip.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 6,
+              "label": "thin evidence",
+              "count_before_country_rule": 6,
+              "post_ids": [
+                "playstore-14861a835d",
+                "playstore-1ea9991a7b",
+                "playstore-83ef1b620d",
+                "playstore-33f407f628",
+                "playstore-25cdf1003d",
+                "playstore-9c3af00618"
+              ]
+            },
+            "against": {
+              "count": 4,
+              "label": "thin evidence",
+              "count_before_country_rule": 4,
+              "post_ids": [
+                "playstore-f88b011504",
+                "playstore-b1d56ac23e",
+                "playstore-c2a824039e",
+                "playstore-5ae5f4bdd3"
+              ]
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [
+          {
+            "text": "paying me back later in a lump sum",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=024bc8c9-32fb-4947-842d-cab416e47c28",
+            "stars": 5,
+            "post_id": "playstore-14861a835d"
+          },
+          {
+            "text": "We reached an equilibrium at some point and pretty much stopped using it",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=70cef727-04e5-43ad-985e-76379941b5f9",
+            "stars": 1,
+            "post_id": "playstore-25cdf1003d"
+          }
+        ],
+        "quotes_against": [
+          {
+            "text": "I tend to do my finances at the end of the week or month",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=084c02f3-aa53-4968-a8c7-302c20919b6f",
+            "stars": 3,
+            "post_id": "playstore-5ae5f4bdd3"
+          }
+        ],
+        "review_gap": "The reviews counted against seem to enter expenses late too, so the 7-day clock would also start late. No review says a sum was too small to bother settling.",
+        "metric_effect": "With monthly settling, anything added more than 7 days before settling day fails, even in a happy group.",
+        "interview_question": "When did you last settle up, and what made you do it that day?",
+        "wrong_if": "There was no regular date, trip end or rent day."
+      },
+      {
+        "id": "H5",
+        "title": "Nobody pushes",
+        "claim": "The person who is owed doesn't ask, and the person who owes feels no pressure to pay.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 3,
+              "label": "thin evidence",
+              "count_before_country_rule": 3,
+              "post_ids": [
+                "playstore-563a67a23a",
+                "playstore-8cf6f0988d",
+                "playstore-0d875cd303"
+              ]
+            },
+            "against": {
+              "count": 5,
+              "label": "thin evidence",
+              "count_before_country_rule": 5,
+              "post_ids": [
+                "playstore-07f3d86a3e",
+                "playstore-6f529092dd",
+                "playstore-41cbdac64c",
+                "playstore-bfcd626b5e",
+                "playstore-394dd380e8"
+              ]
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [
+          {
+            "text": "dost paise waps nahi bhejte kabhi",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=c42df52e-01d5-49ea-b2dd-7aa944041736",
+            "stars": 1,
+            "post_id": "playstore-563a67a23a"
+          },
+          {
+            "text": "there should be an option to settle money owed through \"Forgive\" or \"Bad Debt\"",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=f781689c-27b5-4a6f-a61d-181149c8ba63",
+            "stars": 1,
+            "post_id": "playstore-0d875cd303"
+          }
+        ],
+        "quotes_against": [
+          {
+            "text": "individuals in our group raced each other to pay the expenses",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=cd783a2e-3170-45b7-a359-222f149b0e59",
+            "stars": 5,
+            "post_id": "playstore-41cbdac64c"
+          },
+          {
+            "text": "Makes the whole process less awkward",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=d28ce4fe-fe90-4746-a7cc-551935befb48",
+            "stars": 5,
+            "post_id": "playstore-07f3d86a3e"
+          }
+        ],
+        "review_gap": "No review evidence that anyone felt awkward asking. One of the reviews counted for is a joke. The first quote means: friends never send the money back.",
+        "metric_effect": "Expenses stay open indefinitely, not just a few days late.",
+        "interview_question": "Think of someone who paid you back late. Did you ask them, and how soon did they pay?",
+        "wrong_if": "They asked early and it still dragged."
+      },
+      {
+        "id": "H6",
+        "title": "They don't notice they owe",
+        "claim": "The person who owes doesn't see the expense or the reminder.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 7,
+              "label": "thin evidence",
+              "count_before_country_rule": 7,
+              "post_ids": [
+                "playstore-d20dc59e26",
+                "playstore-197ac70dce",
+                "playstore-9209ea8480",
+                "playstore-a133813651",
+                "playstore-9078beeb61",
+                "playstore-e4c26f129e",
+                "playstore-ea7b98798c"
+              ]
+            },
+            "against": {
+              "count": 2,
+              "label": "thin evidence",
+              "count_before_country_rule": 2,
+              "post_ids": [
+                "playstore-aacd9dcf4c",
+                "playstore-c7b7173f87"
+              ]
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [
+          {
+            "text": "my friends have to text me to remind me to look into splitwise now",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=492560ee-6bb3-4ccb-89d1-982084d070e7",
+            "stars": 4,
+            "post_id": "playstore-d20dc59e26"
+          }
+        ],
+        "quotes_against": [
+          {
+            "text": "give reminder too",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=ebccb88f-55a0-4dd0-857a-63088b1062ff",
+            "stars": 5,
+            "post_id": "playstore-aacd9dcf4c"
+          }
+        ],
+        "review_gap": "Only 1 of the reviews found says they stopped seeing reminders. The rest only complain about spammy notifications.",
+        "metric_effect": "The 7 days pass before the person knows they owe anything.",
+        "interview_question": "Without opening the app, what do you owe right now? (Then check together.)",
+        "wrong_if": "They already knew."
+      },
+      {
+        "id": "H7",
+        "title": "They can't pay yet",
+        "claim": "The person who owes is short of money until salary or pocket money arrives.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 0,
+              "label": "thin evidence",
+              "count_before_country_rule": 0,
+              "post_ids": []
+            },
+            "against": {
+              "count": 0,
+              "label": "thin evidence",
+              "count_before_country_rule": 0,
+              "post_ids": []
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [],
+        "quotes_against": [],
+        "review_gap": "No review evidence. Nobody mentions waiting for salary or pocket money. Included because it is the direct rival to the idea that flatmates can pay but don't.",
+        "metric_effect": "Settling would bunch up after payday, and reminders wouldn't help much.",
+        "interview_question": "While that expense was open, did you spend a similar amount on something else?",
+        "wrong_if": "They had the money and spent it elsewhere."
+      },
+      {
+        "id": "H8",
+        "title": "The list of expenses is incomplete",
+        "claim": "The group holds off settling, or abandons Splitwise, because not everything could be added.",
+        "evidence": {
+          "play_store": {
+            "for": {
+              "count": 13,
+              "label": null,
+              "count_before_country_rule": 14,
+              "post_ids": [
+                "playstore-b1d09eb0e4",
+                "playstore-26fdd7dee2",
+                "playstore-61c5100603",
+                "playstore-a81e056d5c",
+                "playstore-a53b3d90e0",
+                "playstore-0ed0501ee5",
+                "playstore-5bf607b58e",
+                "playstore-24949c8e2a",
+                "playstore-261c86d68d",
+                "playstore-f88b011504",
+                "playstore-a548d8455b",
+                "playstore-fa8534cdf1",
+                "playstore-4a4d76c3e6"
+              ]
+            },
+            "against": {
+              "count": 6,
+              "label": "thin evidence",
+              "count_before_country_rule": 6,
+              "post_ids": [
+                "playstore-e1bc92033d",
+                "playstore-16fb81edb2",
+                "playstore-69a5ef93bd",
+                "playstore-470a26fd65",
+                "playstore-42faf3047e",
+                "playstore-1a90213486"
+              ]
+            }
+          },
+          "interviews": {
+            "count": null,
+            "status": "not available: no interview notes yet"
+          },
+          "survey": {
+            "count": null,
+            "status": "not available: no survey data yet"
+          }
+        },
+        "quotes_for": [
+          {
+            "text": "Half way, it will stop you",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=1444f042-975d-4e01-84b2-55da604339cb",
+            "stars": 1,
+            "post_id": "playstore-61c5100603"
+          },
+          {
+            "text": "Can't wait to delete as soon as we're home from this trip",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=0fb664b9-ce6d-4b18-afed-ec5b3bf1913e",
+            "stars": 1,
+            "post_id": "playstore-0ed0501ee5"
+          }
+        ],
+        "quotes_against": [
+          {
+            "text": "Free version is usually more than enough",
+            "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=ebaeadac-d919-48c6-953c-8edd65005587",
+            "stars": 5,
+            "post_id": "playstore-42faf3047e"
+          }
+        ],
+        "review_gap": "Many reviews mention the daily limit, but none says it delayed settling.",
+        "metric_effect": "Blocked expenses never enter the metric. It only suffers if people hold off on expenses already added, or abandon the group.",
+        "interview_question": "When you last settled late, was anything missing from Splitwise?",
+        "wrong_if": "Everything was already in."
+      }
+    ]
+  }
+}
