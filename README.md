@@ -69,3 +69,5 @@ This writes `golden/golden_20.csv` (empty labels, gitignored). Fill it in using 
 ```
 - Makes no Groq calls. It needs the local files in `data/`.
 - Counts show what people wrote about in reviews. They don't measure actual usage.
+
+edited from iPad
